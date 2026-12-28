@@ -1,0 +1,26 @@
+# Chaves secretas e variaveis de ambiente
+.env
+
+# Extratos reais e dados pessoais
+*.pdf
+*.csv
+extratos/
+dados_reais/
+
+# Banco de dados local (vai guardar seus gastos)
+*.db
+*.sqlite
+*.sqlite3
+
+# Ambiente virtual do Python
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos locais do editor e sistema
+.vscode/
+.DS_Store
+Thumbs.db
